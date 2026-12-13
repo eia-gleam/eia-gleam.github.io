@@ -676,6 +676,7 @@ button {
 .contact-mail:hover { border-color: var(--ink); }
 .contact-note {
   margin: 22px 0 0;
+  word-break: keep-all;
   font-size: 12px;
   line-height: 1.9;
   color: var(--muted);
