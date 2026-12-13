@@ -244,6 +244,7 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
   min-height: 100svh;
+  padding-top: var(--nav-h);
   background: var(--paper);
 }
 .hero-copy {
@@ -251,7 +252,7 @@ button {
   flex-direction: column;
   justify-content: center;
   gap: 0;
-  padding: calc(var(--nav-h) + 5vh) var(--gutter) 9vh clamp(var(--gutter), 7vw, 110px);
+  padding: 4vh var(--gutter) 9vh clamp(var(--gutter), 7vw, 110px);
 }
 .eyebrow {
   font-size: 10px;
@@ -353,6 +354,8 @@ button {
   position: relative;
   overflow: hidden;
   background: #ecebe6;
+  min-height: 0;
+  height: 100%;
 }
 .hero-media img {
   width: 100%;
@@ -497,11 +500,13 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(10px, 1.6vw, 22px);
+  aspect-ratio: 4 / 5;
+  padding: clamp(12px, 1.8vw, 26px);
 }
 .work-fig img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
   transition: transform 0.9s var(--ease), opacity 0.4s var(--ease);
 }
 .work-btn:hover .work-fig img { transform: scale(1.018); opacity: 0.94; }
@@ -880,9 +885,10 @@ body.is-locked { overflow: hidden; }
   .hero {
     grid-template-columns: 1fr;
     min-height: 0;
+    padding-top: var(--nav-h);
   }
   .hero-copy {
-    padding: calc(var(--nav-h) + 7vh) var(--gutter) 6vh;
+    padding: 6vh var(--gutter) 6vh;
   }
   .hero-media {
     order: 2;
