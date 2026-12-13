@@ -23,6 +23,8 @@ GitHub Pages(`eia-gleam.github.io`)에 그대로 올리면 바로 열립니다.
 1. **작품 정보**(제목·연도·재료·규격·작가노트)는 `mini-apps/eia-catalog/index.html`의
    `WORKS` 배열이 원본입니다. 카탈로그를 고친 뒤 아래를 실행하면 홈페이지에 반영됩니다.
 2. 작가노트는 `artist/statements/2027-화랑미술제-ZOOM-IN-작가노트.md`를 읽습니다.
+   화랑미술제 ZOOM-IN 신청서 맥락 문단("이번 ZOOM-IN에 출품하는 …")은 홈페이지에서만 빼고 싣습니다
+   (`build_site.py`의 `HOME_EXCLUDE`). 원본 md는 신청서용으로 그대로 둡니다.
 3. 이력(CV)은 `_build/build_site.py` 안의 `CV` 표에 있습니다(`artist/cv.md`와 맞춰 관리).
 
 ```bash
