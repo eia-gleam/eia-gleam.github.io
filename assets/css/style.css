@@ -929,6 +929,16 @@ body.is-locked { overflow: hidden; }
 @media (max-width: 720px) {
   .nav { display: none; }
   .menu-btn { display: flex; }
+  .hero-copy { padding: 3.5vh var(--gutter) 4vh; }
+  .eyebrow { margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(44px, 15vw, 62px); }
+  .hero-name-en { margin-top: 14px; }
+  .hero-role { margin-top: 16px; }
+  .hero-lead { margin-top: 10px; font-size: 14.5px; line-height: 1.9; }
+  .hero-upcoming { margin-top: 22px; padding: 14px 0 12px; }
+  .hero-actions { margin-top: 22px; gap: 24px; }
+  .hero-media { height: 46vh; min-height: 300px; padding: 8px 16px 30px; }
+  .hero-media figcaption { right: 16px; bottom: 10px; font-size: 9px; }
   .works-grid { grid-template-columns: 1fr; gap: 34px; }
   .section-head { margin-bottom: 30px; }
   .filters { gap: 18px; margin-top: -8px; }
